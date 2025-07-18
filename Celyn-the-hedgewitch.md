@@ -8,6 +8,26 @@
 1. pick what skills you're putting points into **Skills?!?!**
 1. plug it all into a sheet
 
+Base Stats:
+* Str 8: -2 points
+* Dex 13: +3 points
+* Con 13: +3 points
+* Int 15: +7 points
+* Wis 14: +5 points
+* Cha 13: +3 points
+* Total Points:  19/20
+
+Sylph Adjusted:
+* Str 8 (-1)
+* Dex 15 (+2)
+* Con 11 (-)
+* Int 17 (+3)
+* Wis 14 (+2)
+* Cha 13 (+1)
+
+* Spell Pool: Class level + Int Modifier
+    * 4/day
+
 Sylph Race:
     https://www.d20pfsrd.com/races/other-races/featured-races/arg-sylph
 
